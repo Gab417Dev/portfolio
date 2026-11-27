@@ -9,6 +9,8 @@ WAKATIME_API_KEY = os.environ.get("WAKATIME_API_KEY")
 def get_github_data():
     headers = {"Authorization": f"Bearer {GITHUB_TOKEN}"} if GITHUB_TOKEN else {}
 
+    print("length:", len(GITHUB_TOKEN))
+
     response = requests.get("https://api.github.com/user", headers=headers)
     response.raise_for_status()
     data = response.json()
