@@ -4,9 +4,8 @@
 name: Daily data update and deploy
 on:
   schedule:
-    - cron: '0 22 * 3-10 *'  # CEST
-    - cron: '0 23 * 11,12 *' # CET November-December
-    - cron: '0 23 * 1,2 *'   # CET January-February
+    - cron: '0 0 * * *'
+      timezone: 'Europe/Rome'
   workflow_dispatch:
 
 permissions:
@@ -31,7 +30,7 @@ jobs:
       - name: Run data getter
         run: python scripts/get_data.py
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
 
       - name: Setup Node
