@@ -1,0 +1,141 @@
+{
+  "qnanc": {
+    "items": [
+      {
+        "question": "Why is Digital Dreamers making a game engine and not using Unreal or Unity?",
+        "answer": "This could be in the normal FAQ, if the reason wasn't dumb, so, on linux Unreal Engine works like pure shit, so I decided to make one, and the others on the team thought it sounded cool enough to approve it"
+      },
+      {
+        "question": "Why do you have Nino from The Quintessential Quintuplets as your pfp?",
+        "answer": "My friend wanted to make a tiktok trend, and I really didn't have something good for a pfp"
+      },
+      {
+        "question": "What is the most difficult part of programming for you?",
+        "answer": "To me personally, it's debugging and naming things"
+      },
+      {
+        "question": "Light mode or dark mode?",
+        "answer": "I'm not a maniac, I might be crazy, but you will never see me using light mode"
+      },
+      {
+        "question": "Why the name Gab?",
+        "answer": "Well, my real name is Gabriel, you can probably guess how I decided that name"
+      },
+      {
+        "question": "Do you vibecode?",
+        "answer": "Sometimes, I'm not a die-hard claude code user with the 200€ plan, I sometimes use claude to help me with things that I find hard to solve or to do (or if I have a cool idea for personal things and I really don't feel like coding), like a good 90% of Digital Dreamers code it's human generated trust me"
+      },
+      {
+        "question": "Worst code ever written?",
+        "answer": "There was a utility library for Digital Dreamers and I mainly maintained, it was ass, there where some part of it that we really like (some of them are still in DDGE today) but man it sucked a lot"
+      },
+      {
+        "question": "Tabs or spaces?",
+        "answer": "I prefer pressing tab, like I believe most people, but I set the editor to put 4 spaces and not the tab character"
+      },
+      {
+        "question": "Pineapple on pizza?",
+        "answer": "LOL, nice ragebait, I'm Albanian, and even I think that people who put pineapple on pizza are psychopaths"
+      },
+      {
+        "question": "Why is there an unserious section in a portfolio?",
+        "answer": "Yes"
+      }
+    ]
+  },
+  "off_duty": {
+    "media":{
+      "games": {
+        "top": [
+          {
+            "name": "Red Dead Redemption 2",
+            "cover_link": "https://images.igdb.com/igdb/image/upload/t_720p/co1q1f.webp"
+          },
+          {
+            "name": "Hollow Knight",
+            "cover_link": "https://images.igdb.com/igdb/image/upload/t_720p/cobfzp.webp"
+          },
+          {
+            "name": "Batman: Arkham Knight",
+            "cover_link": "https://images.igdb.com/igdb/image/upload/t_720p/coagib.webp"
+          }
+        ],
+        "latest": {
+          "name": "Grand Theft Auto VI",
+          "cover_link": "https://images.igdb.com/igdb/image/upload/t_720p/cocv1v.webp"
+        }
+      },
+      "movies": {
+        "top": [
+          {
+            "name": "Avengers: Endgame",
+            "cover_link": "https://image.tmdb.org/t/p/w500/bR8ISy1O9XQxqiy0fQFw2BX72RQ.jpg"
+          },
+          {
+            "name": "Avengers: Infinity War",
+            "cover_link": "https://www.themoviedb.org/t/p/w600_and_h900_face/t24aimjQLa0dyoZQEbSws7XK1U0.jpg"
+          },
+          {
+            "name": "Fight Club",
+            "cover_link": "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg"
+          }
+        ],
+        "latest": {
+          "name": "Primetime",
+          "cover_link": "https://image.tmdb.org/t/p/w500/tFwHCZW8LLvKuYjAoCivMFQAKmJ.jpg"
+        }
+      },
+      "series": {
+        "top": [
+          {
+            "name": "Breaking Bad",
+            "cover_link": "https://www.themoviedb.org/t/p/w600_and_h900_face/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg"
+          },
+          {
+            "name": "Daredevil",
+            "cover_link": "https://image.tmdb.org/t/p/original/QWbPaDxiB6LW2LjASknzYBvjMj.jpg"
+          },
+          {
+            "name": "Dexter",
+            "cover_link": "https://www.themoviedb.org/t/p/w600_and_h900_face/i8ORB1biusVy703lGxUi5Rle6zA.jpg"
+          }
+        ],
+        "latest": {
+          "name": "Dexter: Resurrection",
+          "cover_link": "https://www.themoviedb.org/t/p/w600_and_h900_face/o2Oyi3boT100bY5kCP4MBiTeetO.jpg"
+        }
+      }
+    },
+    "life": {
+      "relationship_status": "single",
+      "origins": "Albania",
+      "home": "Italy",
+      "birthday": "04-07",
+      "languages": [
+        {
+          "name": "Italian",
+          "level": "Native"
+        },
+        {
+          "name": "English",
+          "level": "C1"
+        },
+        {
+          "name": "Albanian",
+          "level": "Conversational"
+        }
+      ],
+      "setup": {
+        "OS": "CachyOS and Windows",
+        "WM": "Hyprland",
+        "browser": "Helium",
+        "editor": "Primarily JetBrains' solutions"
+      },
+      "fuel": {
+        "food": "Sushi probably",
+        "drink": "Water",
+        "energy_drink": "Monster Mango Loco"
+      }
+    }
+  }
+}

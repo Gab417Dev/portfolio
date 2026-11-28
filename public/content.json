@@ -1,3 +1,134 @@
 {
-
+  "projects": [
+    {
+      "name": "DDGE",
+      "description": "Digital Dreamers' Game Engine is a proprietary game engine made with C++, Vulkan, a custom fork of NVRHI, Slang, Luau etc",
+      "full_description_file": "",
+      "status": "work in progress",
+      "tags": [ "C++", "DD" ],
+      "links": {
+        "github": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "PrismAI",
+      "description": "My personal AI assistant",
+      "full_description_file": "",
+      "status": "stable",
+      "tags": [ "TS" ],
+      "links": {
+        "github": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "NVRHI Fork",
+      "description": "Digital Dreamers' custom fork of NVIDIA's NVRHI",
+      "full_description_file": "",
+      "status": "stable",
+      "tags": [ "C++", "DD" ],
+      "links": {
+        "github": "",
+        "website": ""
+      }
+    },
+    {
+      "name": "DDSL",
+      "description": "Custom shading language",
+      "full_description_file": "",
+      "status": "cancelled",
+      "tags": [ "C++", "DD" ],
+      "links": {
+        "github": "",
+        "website": ""
+      }
+    }
+  ],
+  "stacks": [
+    {
+      "name": "Systems Development",
+      "languages": [
+        { "name": "C++" },
+        { "name": "C" },
+        { "name": "CMake" },
+        { "name": "Luau" }
+      ]
+    },
+    {
+      "name": "Graphics Programming",
+      "languages": [
+        { "name": "Vulkan" },
+        { "name": "OpenGL" },
+        { "name": "NVRHI" },
+        { "name": "Slang" }
+      ]
+    },
+    {
+      "name": "Web Development",
+      "languages": [
+        { "name": "TypeScript" },
+        { "name": "React" },
+        { "name": "Vite" },
+        { "name": "Next.js" },
+        { "name": "Bun" }
+      ]
+    },
+    {
+      "name": "Mobile App Development",
+      "languages": [
+        { "name": "Dart" }
+      ]
+    },
+    {
+      "name": "Scripting & Automation",
+      "languages": [
+        { "name": "Python" },
+        { "name": "Bash" },
+        { "name": "Lua" },
+        { "name": "GitHub Actions" }
+      ]
+    },
+    {
+      "name": "Data & Cloud",
+      "languages": [
+        { "name": "PostgreSQL" },
+        { "name": "SQLite" },
+        { "name": "Firebase" },
+        { "name": "Cloudflare" }
+      ]
+    },
+    {
+      "name": "Collaboration & Deployment",
+      "languages": [
+        { "name": "GitHub" },
+        { "name": "Forgejo" },
+        { "name": "Docker" }
+      ]
+    }
+  ],
+  "faq": {
+    "items": [
+      {
+        "question": "Of what do you mainly deal with?",
+        "answer": "I specialize mainly in low-level programming via C++, graphics programming (via OpenGL and Vulkan) and developer tooling"
+      },
+      {
+        "question": "Are your personal public Github projects free to use?",
+        "answer": "Yes, every one of them will be under MIT, with a few exceptions (like FMS2LNIC++)"
+      },
+      {
+        "question": "Are you open to open-source contributions or technical collaborations?",
+        "answer": "Absolutely, I'm really interested in collaborating with others (unless it messes with Digital Dreamers)"
+      },
+      {
+        "question": "How are Digital Dreamers projects handled on this portfolio?",
+        "answer": "For open-source projects they have links for the Github repo, for Digital Dreamers proprietary projects there will just be the description of the project"
+      },
+      {
+        "question": "How can I get in touch with you?",
+        "answer": "You can reach out to me via email (gab@digital-dreamers.it)"
+      }
+    ]
+  }
 }
