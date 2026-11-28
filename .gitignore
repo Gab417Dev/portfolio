@@ -27,4 +27,4 @@ venv
 __pycache__
 *.pyc
 
-public/third_party.json
+public/thirdParty.json

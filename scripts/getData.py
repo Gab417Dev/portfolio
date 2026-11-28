@@ -88,7 +88,7 @@ def main():
         "wakatime": wakatime
     }
 
-    with open("public/third_party.json", "w", encoding="utf-8") as file:
+    with open("public/thirdParty.json", "w", encoding="utf-8") as file:
         json.dump(output, file, ensure_ascii=False, indent=4)
 
     print(json.dumps(output, ensure_ascii=False, indent=4))
