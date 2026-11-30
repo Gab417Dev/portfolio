@@ -21,6 +21,14 @@
     gap: 24px;
 }
 
+.hero__pfp {
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    aspect-ratio: 1 / 1;
+    border: 2px solid var(--color-border);
+}
+
 .hero__introduction {
     display: flex;
     flex-direction: column;
@@ -54,6 +62,10 @@
 .hero__affiliation {
     margin: 0;
     line-height: 1.5;
+}
+
+.hero__affiliation a {
+    color: var(--color-accent);
 }
 
 .hero__role {
@@ -125,7 +137,7 @@
 
 .hero__statistics {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 24px;
 }
 
@@ -167,8 +179,19 @@
     }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 480px) {
     .hero__identity {
         flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero__introduction {
+        align-items: center;
+    }
+
+    .hero__name,
+    .hero__actions {
+        justify-content: center;
     }
 }

@@ -32,13 +32,7 @@ function ProfilePicture({ size = 88 }) {
             alt="pfp"
             width={size}
             height={size}
-            style={{
-                borderRadius: "50%",
-                objectFit: "cover",
-                display: "block",
-                aspectRatio: "1 / 1",
-                border: "2px solid var(--color-border)",
-            }}
+            className="hero__pfp"
         />
     );
 }
@@ -50,6 +44,7 @@ export function Hero() {
     const stars = data?.github.stars ?? 0;
     const repositories = data?.github.total_repos ?? 0;
     const codingTime = data?.wakatime.total_time ?? "-";
+    const dailyAverage = data?.wakatime.daily_average ?? "-";
 
     const topLanguage =
         data?.wakatime.top_languages.find(
@@ -119,6 +114,15 @@ export function Hero() {
                     </span>
                     <span className="hero__stat-value">
                         {loading ? "-" : error ? "-" : codingTime}
+                    </span>
+                </div>
+
+                <div className="hero__stat">
+                    <span className="hero__stat-label">
+                        Daily average
+                    </span>
+                    <span className="hero__stat-value">
+                        {loading ? "-" : error ? "-" : dailyAverage}
                     </span>
                 </div>
 
