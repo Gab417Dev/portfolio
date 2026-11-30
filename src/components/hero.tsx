@@ -21,6 +21,10 @@ interface ThirdPartyData {
     };
 }
 
+const IGNORED_LANGUAGES = new Set([
+    "json", "markdown", "yaml", "toml", "text", "other",
+]);
+
 function ProfilePicture({ size = 88 }) {
     return (
         <img
@@ -49,7 +53,7 @@ export function Hero() {
 
     const topLanguage =
         data?.wakatime.top_languages.find(
-            (language) => language.name.toLowerCase() !== "other"
+            (language) => !IGNORED_LANGUAGES.has(language.name.toLowerCase())
         )?.name ?? "-";
 
     return (
@@ -88,7 +92,6 @@ export function Hero() {
 
                         <a
                             href="mailto:gab@digital-dreamers.it"
-                            target="_blank"
                             className="hero__button hero__button--secondary"
                         >
                             <LuMail size={18} />
