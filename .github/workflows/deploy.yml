@@ -1,4 +1,4 @@
-# this workflow deploys and pulls the data daily at 12 am in central Europe
+# this workflow deploys and pulls the data daily at 12 am in central Europe and when a commit is pushed on main
 # dispatch this manually if some very important data is changed
 
 name: Daily data update and deploy
@@ -7,12 +7,18 @@ on:
     - cron: '0 22 * 3-10 *'  # CEST
     - cron: '0 23 * 11,12 *' # CET November-December
     - cron: '0 23 * 1,2 *'   # CET January-February
+  push:
+    branches: [ main ]
   workflow_dispatch:
 
 permissions:
   contents: read
   pages: write
   id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build:
