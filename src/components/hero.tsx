@@ -73,7 +73,7 @@ export function Hero() {
                     </p>
 
                     <p className="hero__affiliation">
-                        Founder of <a href="https://digital-dreamers.it"><strong>Digital Dreamers</strong></a>
+                        Founder of <a href="https://digital-dreamers.it" target="_blank"><strong>Digital Dreamers</strong></a>
                     </p>
 
                     <div className="hero__actions">
