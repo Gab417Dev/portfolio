@@ -1,0 +1,76 @@
+{
+  "projects": [
+    {
+      "id": "ddge",
+      "name": "DDGE",
+      "description": "Digital Dreamers' Game Engine is a proprietary game engine made with C++, Vulkan, a custom fork of NVRHI, Slang, Luau etc",
+      "full_description_file": "projects/ddge.md",
+      "status": "work in progress",
+      "tags": [ "C++", "DD" ],
+      "links": {
+        "github": "",
+        "website": "https://ddge.digital-dreamers.it"
+      }
+    },
+    {
+      "id": "prism-ai",
+      "name": "PrismAI",
+      "description": "My personal AI assistant",
+      "full_description_file": "",
+      "status": "stable",
+      "tags": [ "TS" ],
+      "links": {}
+    },
+    {
+      "id": "nvrhi",
+      "name": "NVRHI Fork",
+      "description": "Digital Dreamers' custom fork of NVIDIA's NVRHI",
+      "full_description_file": "",
+      "status": "stable",
+      "tags": [ "C++", "DD" ],
+      "links": {}
+    },
+    {
+      "id": "ddsl",
+      "name": "DDSL",
+      "description": "Custom shading language",
+      "full_description_file": "",
+      "status": "cancelled",
+      "tags": [ "C++", "DD" ],
+      "links": {}
+    },
+    {
+      "id": "dreambot",
+      "name": "DreamBot",
+      "description": "Digital Dreamers' Discord server bot",
+      "full_description_file": "",
+      "status": "development paused",
+      "tags": [ "TS", "DD" ],
+      "links": {}
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio",
+      "description": "You are seeing it right now",
+      "full_description_file": "",
+      "status": "work in progress",
+      "tags": [ "TS", "Open Source" ],
+      "links": {
+        "github": "https://github.com/Gab417Dev/portfolio",
+        "website": "https://gab417dev.github.io/portfolio/"
+      }
+    },
+    {
+      "id": "fms2lnicpp",
+      "name": "FMS2LNICPP",
+      "description": "A way for me to learn networking in C++",
+      "full_description_file": "",
+      "status": "work in progress",
+      "tags": [ "C++", "Open Source" ],
+      "links": {
+        "github": "https://github.com/Gab417Dev/FMS2LNIC-",
+        "website": ""
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import { useJson } from "../hooks/useJson";
+import { useJson } from "../../hooks/useJson.ts";
 import { SiGithub } from "react-icons/si";
 import { LuMail } from "react-icons/lu";
 import "./hero.css";
