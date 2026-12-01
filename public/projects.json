@@ -6,7 +6,7 @@
       "description": "Digital Dreamers' Game Engine is a proprietary game engine made with C++, Vulkan, a custom fork of NVRHI, Slang, Luau etc",
       "full_description_file": "projects/ddge.md",
       "status": "work in progress",
-      "tags": [ "C++", "DD" ],
+      "tags": [ "C++", "Luau", "DD" ],
       "links": {
         "github": "",
         "website": "https://ddge.digital-dreamers.it"
@@ -18,7 +18,7 @@
       "description": "My personal AI assistant",
       "full_description_file": "",
       "status": "stable",
-      "tags": [ "TS" ],
+      "tags": [ "TS", "Dart", "Docker", "Flutter" ],
       "links": {}
     },
     {
@@ -54,7 +54,7 @@
       "description": "You are seeing it right now",
       "full_description_file": "",
       "status": "work in progress",
-      "tags": [ "TS", "Open Source" ],
+      "tags": [ "TS", "React", "Vite", "Open Source" ],
       "links": {
         "github": "https://github.com/Gab417Dev/portfolio",
         "website": "https://gab417dev.github.io/portfolio/"

@@ -239,6 +239,12 @@
 
 .project-card__tags span[data-tag="C++"] { --tag-color: #659ad2; }
 .project-card__tags span[data-tag="TS"] { --tag-color: #3b8eea; }
+.project-card__tags span[data-tag="Luau"] { --tag-color: #00a2ff; }
+.project-card__tags span[data-tag="Dart"] { --tag-color: #40c4d0; }
+.project-card__tags span[data-tag="Docker"] { --tag-color: #2496ed; }
+.project-card__tags span[data-tag="Flutter"] { --tag-color: #54c5f8; }
+.project-card__tags span[data-tag="React"] { --tag-color: #61dafb; }
+.project-card__tags span[data-tag="Vite"] { --tag-color: #9d7bff; }
 .project-card__tags span[data-tag="Open Source"] { --tag-color: #56b68b; }
 
 .project-card__tags span[data-tag="DD"] {
