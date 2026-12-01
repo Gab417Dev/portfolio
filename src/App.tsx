@@ -5,6 +5,7 @@ import { ProjectsPage } from "./components/projects/projectsPage.tsx";
 import { ProjectDetails } from "./components/projects/projectDetails.tsx";
 import { Stack } from "./components/stack/stack.tsx";
 import { Faq } from "./components/faq/faq.tsx";
+import { Footer } from "./components/footer/footer.tsx";
 import "./App.css";
 
 function App() {
@@ -32,6 +33,7 @@ function App() {
                 />
                 <Route path="/projects/:id" element={<ProjectDetails />} />
             </Routes>
+            <Footer/>
         </HashRouter>
     );
 }
