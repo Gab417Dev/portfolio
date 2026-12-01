@@ -1,0 +1,114 @@
+.faq {
+    interpolate-size: allow-keywords;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 900px;
+    margin-inline: auto;
+    padding: 32px;
+}
+
+.faq h2 {
+    margin: 0 0 16px;
+}
+
+.faq__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.faq__item {
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    transition: border-color 200ms ease, background-color 200ms ease;
+}
+
+.faq__item:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.faq__item[open] {
+    border-color: color-mix(in srgb, var(--color-accent) 55%, transparent);
+    background: color-mix(in srgb, var(--color-accent) 5%, transparent);
+}
+
+.faq__item summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.faq__item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq__number {
+    color: var(--color-accent);
+    font-family: ui-monospace, "JetBrains Mono", monospace;
+    font-size: 0.8rem;
+}
+
+.faq__question {
+    flex: 1;
+}
+
+.faq__item summary svg {
+    flex-shrink: 0;
+    opacity: 0.6;
+    transition: transform 250ms ease;
+}
+
+.faq__item[open] summary svg {
+    color: var(--color-accent);
+    opacity: 1;
+    transform: rotate(45deg);
+}
+
+.faq__item p {
+    margin: 0;
+    padding: 0 20px 20px;
+    line-height: 1.7;
+    opacity: 0.75;
+}
+
+.faq__item p a {
+    color: var(--color-accent);
+}
+
+.faq__item::details-content {
+    height: 0;
+    overflow: clip;
+    transition: height 250ms ease, content-visibility 250ms allow-discrete;
+}
+
+.faq__item[open]::details-content {
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .faq {
+        padding: 22px;
+    }
+
+    .faq__item summary {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .faq__item p {
+        padding: 0 16px 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .faq__item summary svg,
+    .faq__item::details-content {
+        transition: none;
+    }
+}

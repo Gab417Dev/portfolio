@@ -61,7 +61,7 @@
   "faq": {
     "items": [
       {
-        "question": "Of what do you mainly deal with?",
+        "question": "Of what do you mainly work on?",
         "answer": "I specialize mainly in low-level programming via C++, graphics programming (via OpenGL and Vulkan) and developer tooling"
       },
       {

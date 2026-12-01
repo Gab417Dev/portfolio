@@ -3,8 +3,9 @@ import { Hero } from "./components/hero/hero.tsx";
 import { FeaturedProjects } from "./components/projects/featuredProjects.tsx";
 import { ProjectsPage } from "./components/projects/projectsPage.tsx";
 import { ProjectDetails } from "./components/projects/projectDetails.tsx";
+import { Stack } from "./components/stack/stack.tsx";
+import { Faq } from "./components/faq/faq.tsx";
 import "./App.css";
-import {Stack} from "./components/stack/stack.tsx";
 
 function App() {
     return (
@@ -18,6 +19,7 @@ function App() {
                             <Hero/>
                             <FeaturedProjects/>
                             <Stack/>
+                            <Faq/>
                         </>
                     }
                 />
