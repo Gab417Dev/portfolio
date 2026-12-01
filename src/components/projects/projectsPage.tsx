@@ -13,7 +13,7 @@ export function ProjectsPage() {
 
     const visible = selected.length === 0
         ? projects
-        : projects.filter((p) => selected.some((tag) => p.tags.includes(tag)));
+        : projects.filter((p) => selected.every((tag) => p.tags.includes(tag)));
 
     function toggle(tag: string) {
         const next = selected.includes(tag)
