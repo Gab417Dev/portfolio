@@ -4,6 +4,7 @@ import { FeaturedProjects } from "./components/projects/featuredProjects.tsx";
 import { ProjectsPage } from "./components/projects/projectsPage.tsx";
 import { ProjectDetails } from "./components/projects/projectDetails.tsx";
 import "./App.css";
+import {Stack} from "./components/stack/stack.tsx";
 
 function App() {
     return (
@@ -16,6 +17,7 @@ function App() {
                         <>
                             <Hero/>
                             <FeaturedProjects/>
+                            <Stack/>
                         </>
                     }
                 />

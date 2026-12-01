@@ -20,18 +20,13 @@
       ]
     },
     {
-      "name": "Web Development",
+      "name": "Web & Mobile App Development",
       "items": [
         { "name": "TypeScript" },
         { "name": "React" },
         { "name": "Vite" },
         { "name": "Next.js" },
-        { "name": "Bun" }
-      ]
-    },
-    {
-      "name": "Mobile App Development",
-      "items": [
+        { "name": "Bun" },
         { "name": "Dart" },
         { "name": "Flutter" }
       ]
@@ -41,7 +36,7 @@
       "items": [
         { "name": "Python" },
         { "name": "Bash" },
-        { "name": "Lua" },
+        { "name": "Luau" },
         { "name": "GitHub Actions" }
       ]
     },

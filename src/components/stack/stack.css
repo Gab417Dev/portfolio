@@ -1,0 +1,92 @@
+.stack {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 900px;
+    margin-inline: auto;
+    padding: 32px;
+}
+
+.stack h2 {
+    margin: 0 0 16px;
+}
+
+.stack__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.stack__group {
+    padding: 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+
+.stack__group:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+}
+
+.stack__group h3 {
+    margin: 0 0 16px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.6;
+}
+
+.stack__group ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.stack__group li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 6px 10px;
+    border-radius: 8px;
+    background: color-mix(in srgb, var(--tech-color) 7%, transparent);
+    text-align: center;
+    transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.stack__group li svg {
+    width: 28px;
+    height: 28px;
+    color: var(--tech-color);
+}
+
+.stack__group li span {
+    font-size: 0.72rem;
+    line-height: 1.3;
+}
+
+.stack__group li[data-tech="Vulkan"] svg,
+.stack__group li[data-tech="OpenGL"] svg {
+    width: 52px;
+    height: 52px;
+    margin-block: -12px;
+}
+
+@media (min-width: 850px) {
+    .stack__group ul:has(li:nth-child(5):last-child) {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .stack {
+        padding: 22px;
+    }
+
+    .stack__grid {
+        grid-template-columns: 1fr;
+    }
+}
