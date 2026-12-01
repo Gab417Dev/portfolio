@@ -3,7 +3,7 @@
   "stacks": [
     {
       "name": "Systems Development",
-      "languages": [
+      "items": [
         { "name": "C++" },
         { "name": "C" },
         { "name": "CMake" },
@@ -12,7 +12,7 @@
     },
     {
       "name": "Graphics Programming",
-      "languages": [
+      "items": [
         { "name": "Vulkan" },
         { "name": "OpenGL" },
         { "name": "NVRHI" },
@@ -21,7 +21,7 @@
     },
     {
       "name": "Web Development",
-      "languages": [
+      "items": [
         { "name": "TypeScript" },
         { "name": "React" },
         { "name": "Vite" },
@@ -31,13 +31,14 @@
     },
     {
       "name": "Mobile App Development",
-      "languages": [
-        { "name": "Dart" }
+      "items": [
+        { "name": "Dart" },
+        { "name": "Flutter" }
       ]
     },
     {
       "name": "Scripting & Automation",
-      "languages": [
+      "items": [
         { "name": "Python" },
         { "name": "Bash" },
         { "name": "Lua" },
@@ -46,7 +47,7 @@
     },
     {
       "name": "Data & Cloud",
-      "languages": [
+      "items": [
         { "name": "PostgreSQL" },
         { "name": "SQLite" },
         { "name": "Firebase" },
@@ -55,7 +56,7 @@
     },
     {
       "name": "Collaboration & Deployment",
-      "languages": [
+      "items": [
         { "name": "GitHub" },
         { "name": "Forgejo" },
         { "name": "Docker" }
