@@ -6,6 +6,7 @@ import { ProjectDetails } from "./components/projects/projectDetails.tsx";
 import { Stack } from "./components/stack/stack.tsx";
 import { Faq } from "./components/faq/faq.tsx";
 import { Footer } from "./components/footer/footer.tsx";
+import { OffDuty } from "./components/offDuty/offDuty.tsx";
 import "./App.css";
 
 function App() {
@@ -32,6 +33,7 @@ function App() {
                     }
                 />
                 <Route path="/projects/:id" element={<ProjectDetails />} />
+                <Route path="/offduty" element={<OffDuty />} />
             </Routes>
             <Footer/>
         </HashRouter>

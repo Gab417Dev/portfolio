@@ -28,6 +28,7 @@ export function Footer() {
                         <ul>
                             <li><Link to="/">Home</Link></li>
                             <li><Link to="/projects">Projects</Link></li>
+                            <li><Link to="/offduty">Off duty</Link></li>
                             <li>
                                 <a href="https://digital-dreamers.it" target="_blank" rel="noreferrer">
                                     Digital Dreamers
